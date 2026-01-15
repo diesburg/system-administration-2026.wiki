@@ -1,4 +1,4 @@
-# Welcome to the system administration wiki for Spring 2025!
+# Welcome to the system administration wiki for Spring 2026!
 
 This is an area where you can quickly get to information about each of the projects and lectures.  This class introduces projects to guide you through setting up servers and network infrastructure in VMWare vSphere, but the networking and server/service concepts are applicable to any environment.
 
