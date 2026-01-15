@@ -1,7 +1,7 @@
 The following calendar is subject to change. I plan to introduce a new project most weeks on Mondays, with Wednesdays and Fridays being work days. Please refer to the project wiki pages to get more information about each project.
 Week | Topics
 -- | --
-Week 1 | Wed: Syllabus and project overviews<br>Fri: Using vsphere and creating a VM 
+Week 1<br>(1/21 - 1/23) | Wed: Syllabus and project overviews<br>Fri: Using vsphere and creating a VM 
 Week 2 | Mon: <mark>**P1 Linux Server (1 activity point, due by Monday of Week 4)**</mark><br>Wed: Introduction of Debugging Groups, Turning Things In, Diesburg answer questions<br>Fri: IPv4 Review Lecture (see Google Folder for Google Slides)
 Week 3 | Mon: <mark>**P2 Windows Server (1 activity point, due by Monday of Week 5)**</mark>
 Week 4 | Mon: <mark>**P3A Create a Network Diagram (1 activity point, due Monday of Week 6)**</mark><br>Wed: <mark>**P3B Setting up a Network (2 activity points, due by Monday of Week 7)**</mark><br> Fri: Installing and Configuring pfsense
