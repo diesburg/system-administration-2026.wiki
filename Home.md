@@ -5,8 +5,10 @@ This is an area where you can quickly get to information about each of the proje
 ## Start Here
 Here are some helpful links, including the syllabus and class calendar.
 * [Spring 2026 Syllabus](../blob/master/syllabus.pdf)
-* [Demo Video Help](Creating-Demo-Videos)
 * [Class Calendar](Class-Calendar)
+* [Hyper-V manual](https://docs.google.com/document/d/1VRnJSrBD0ELUaLCGZqcrbw7yq4nBomVpEKdDWggL2ZE/edit?tab=t.0#heading=h.lj139gyx90wj)
+* [Project Documentation Template](https://docs.google.com/document/d/16e_vgIgrFtsupy5TbC0yI7Nc3Q_REGRJA_PwnfY0Vp8/edit?tab=t.0) (please copy into your Google folder and modify)
+* [Demo Video Help](Creating-Demo-Videos)
 * [Class Google Folders](https://drive.google.com/drive/folders/15iB_mkVWRvhEyhpsdz-uZu3RIHQqpXI0?usp=drive_link)
 
 ## General Lectures
