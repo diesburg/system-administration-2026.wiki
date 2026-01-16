@@ -1,7 +1,11 @@
 ## Project Links
 * [Project Specification](../blob/master/P1_Getting_Started_With_Linux.pdf)
-* [Project Introduction Video #1](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a0382665-84b6-447f-baaa-b26f0131260d)
-* [Project Introduction Video #2](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b47316aa-19dd-4326-9133-b2720129b01f)
+* [Project Introduction Video #1]
+* [Project Introduction Video #2]
+
+## Resources to Begin
+* [Hyper-V manual](https://docs.google.com/document/d/1VRnJSrBD0ELUaLCGZqcrbw7yq4nBomVpEKdDWggL2ZE/edit?tab=t.0#heading=h.lj139gyx90wj)
+* [Project Documentation Template](https://docs.google.com/document/d/16e_vgIgrFtsupy5TbC0yI7Nc3Q_REGRJA_PwnfY0Vp8/edit?tab=t.0) (please copy into your Google folder and modify)
 
 ## Demo Video
 Take a look here for [help creating your first demo video](Creating-Demo-Videos).
