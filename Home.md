@@ -25,12 +25,12 @@ The following lectures will be given in class, but are also linked here for quic
 Each project below contains project information, the project explanation video, and hints to solve configuration issues that crop up in class.
 
 * [P1 Linux Server](P1-Linux-Server)
-* [P2 Windows Server]<!--(P2-Windows-Server)-->
-* [P3A Create a Network Diagram]<!--(P3A-Create-a-Network-Diagram)-->
-* [P3B Network Setup]<!--(P3B-Setting-up-a-Network)-->
-* [P4 Internal Caching DNS Server]<!--(P4-Internal-Caching-DNS-Server)-->
-* [P5 External DNS Server]<!--(P5-External-DNS-Server)-->
-* [P6 Static HTTPS Webserver]<!--(P6-Static-HTTPS-Webserver)-->
-* [P7A and P7B Active Directory]<!--(P7A-and-P7B-Active-Directory-Authentication-and-Roaming-Profiles)-->
-* [P8 Configure a VPN for Remote Workers]<!--(P8-VPN)-->
+* [P2 Windows Server]
+* [P3A Create a Network Diagram]
+* [P3B Network Setup]
+* [P4 Internal Caching DNS Server]
+* [P5 External DNS Server]
+* [P6 Static HTTPS Webserver]
+* [P7A and P7B Active Directory]
+* [P8 Configure a VPN for Remote Workers]
  
