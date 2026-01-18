@@ -12,7 +12,7 @@ Week 8 (3/9 - 3/13)| (work week)
 Spring Break |
 Week 9 (3/23 - 3/27)| Mon: <mark>**P6 Static HTTPS Webserver (2 points, due by Monday of Week 11)**</mark>
 Week 10 (3/30 - 4/3) | Mon: <mark>**P7A Active Directory Setup and Authentication (2 points, due by Monday of Week 13)**</mark>
-Week 11 (4/7 - 4/10) | Mon: <mark>**P7B Active Directory Roaming Profiles (1 point, due by Monday of Week 14)**</mark>
+Week 11 (4/6 - 4/10) | Mon: <mark>**P7B Active Directory Roaming Profiles (1 point, due by Monday of Week 14)**</mark>
 Week 12 (4/13- 4/17)| Mon: <mark>**P8 Configure a VPN for Remote Workers (1 point, due by Monday of Week 15)**</mark>
 Week 13 (4/20 - 4/24)| Mon: <mark>**Putting the Final Documentation Together (due by Friday of Week 15)**</mark>
 Week 14 (4/27 - 5/1) | (Work Days - Finish Projects and Final Documentation)
