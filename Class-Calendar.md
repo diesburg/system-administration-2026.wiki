@@ -16,5 +16,5 @@ Week 11 (4/6 - 4/10) | Mon: <mark>**P7B Active Directory Roaming Profiles (1 poi
 Week 12 (4/13- 4/17)| Mon: <mark>**P8 Configure a VPN for Remote Workers (1 point, due by Monday of Week 15)**</mark>
 Week 13 (4/20 - 4/24)| Mon: <mark>**Putting the Final Documentation Together (due by Friday of Week 15)**</mark>
 Week 14 (4/27 - 5/1) | (Work Days - Finish Projects and Final Documentation)
-Week 15 (5/4 - 4/8) | (Work Days - Finish Projects and Final Documentation)
+Week 15 (5/4 - 5/8) | (Work Days - Finish Projects and Final Documentation)
 
